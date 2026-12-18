@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luigi and Lovelyn, January 30, 2027</title>
+<meta name="description" content="The wedding of Luigi Dela Cruz and Lovelyn Pandoyos on January 30, 2027 at Don Conrado Winery &amp; Beach House, Bauang, La Union.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+// After the wedding the page switches to a thank-you view. Decided here,
+// before the body renders, so the countdown never flashes on screen.
+(function () {
+  var after = Date.now() >= new Date('2027-01-31T00:00:00+08:00').getTime()
+    || /[?&]after=1(?:&|$)/.test(location.search);
+  if (after) document.documentElement.classList.add('is-after');
+})();
+
+// The opening cover is only armed when motion is welcome. Without this class
+// the cover stays hidden, so the page is fully usable with JavaScript off.
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('has-cover');
+})();
+</script>
+<script>
+// Scroll reveals: hidden only when JS is running, so no-JS visitors see everything.
+(function () {
+  document.documentElement.classList.add('js');
+
+  function initReveals() {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      for (var i = 0; i < items.length; i++) items[i].classList.add('is-in');
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (item) { observer.observe(item); });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initReveals);
+  else initReveals();
+})();
+</script>
+</head>
+<body>
+<div class="cover" id="cover" role="dialog" aria-modal="true" aria-label="Welcome">
+  <div class="cover__inner">
+    <p class="cover__names">Luigi &amp; Lovelyn</p>
+    <button class="btn cover__open" id="coverOpen" type="button">Tap to open</button>
+  </div>
+</div>
+<main id="main">
+  <section class="hero" id="top" aria-label="Luigi and Lovelyn">
+    <h1 class="sr">Luigi and Lovelyn</h1>
+    <img class="hero__photo" src="images/hero.jpg" width="1542" height="1247" alt="Luigi and Lovelyn. Together with our families, we invite you to celebrate with us!" fetchpriority="high">
+  </section>
+
+  <section class="section save" aria-labelledby="count-title">
+    <img class="floral floral--left" src="images/floral-left.png" alt="">
+    <img class="floral floral--right" src="images/floral-right.png" alt="">
+    <div class="container save__inner">
+      <h2 class="reveal" id="count-title">Countdown to Our Big Day</h2>
+      <div class="count" id="count" role="timer" aria-live="off">
+        <div><b id="cd-d">--</b><span>Days</span></div>
+        <div><b id="cd-h">--</b><span>Hours</span></div>
+        <div><b id="cd-m">--</b><span>Minutes</span></div>
+        <div><b id="cd-s">--</b><span>Seconds</span></div>
+      </div>
+
+      <img class="title-icon reveal" src="images/icons/icon-calendar.png" alt="" aria-hidden="true">
+      <h2 class="save__title reveal">Save the Date</h2>
+      <div class="cal reveal" role="img" aria-label="Calendar for January 2027, Saturday the 30th is circled with a heart">
+        <p class="cal__month">January 2027</p>
+        <div class="cal__grid">
+          <span class="cal__dow">Su</span><span class="cal__dow">Mo</span><span class="cal__dow">Tu</span><span class="cal__dow">We</span><span class="cal__dow">Th</span><span class="cal__dow">Fr</span><span class="cal__dow">Sa</span>
+          <span class="cal__day" style="grid-column-start:6">1</span><span class="cal__day">2</span><span class="cal__day">3</span><span class="cal__day">4</span><span class="cal__day">5</span><span class="cal__day">6</span><span class="cal__day">7</span><span class="cal__day">8</span><span class="cal__day">9</span><span class="cal__day">10</span><span class="cal__day">11</span><span class="cal__day">12</span><span class="cal__day">13</span><span class="cal__day">14</span><span class="cal__day">15</span><span class="cal__day">16</span><span class="cal__day">17</span><span class="cal__day">18</span><span class="cal__day">19</span><span class="cal__day">20</span><span class="cal__day">21</span><span class="cal__day">22</span><span class="cal__day">23</span><span class="cal__day">24</span><span class="cal__day">25</span><span class="cal__day">26</span><span class="cal__day">27</span><span class="cal__day">28</span><span class="cal__day">29</span><span class="cal__day cal__day--on">30</span><span class="cal__day">31</span>
+        </div>
+        <p class="cal__note">2:00 in the Afternoon</p>
+      </div>
+      <a class="btn" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FLuigi%20and%20Lovelyn%2F%2FWedding%2F%2FEN%0D%0ACALSCALE%3AGREGORIAN%0D%0AMETHOD%3APUBLISH%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aluigi-lovelyn-wedding-20270130%40luigi-lovelyn%0D%0ADTSTAMP%3A20261216T000000Z%0D%0ADTSTART%3A20270130T060000Z%0D%0ADTEND%3A20270130T100000Z%0D%0ASUMMARY%3ALuigi%20and%20Lovelyn's%20Wedding%0D%0ALOCATION%3ADon%20Conrado%20Winery%20%26%20Beach%20House%5C%2C%20Purok%206%20Bagbag%5C%2C%20Bauang%5C%2C%20La%20Union%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="luigi-lovelyn-wedding.ics">Add to calendar</a>
+    </div>
+  </section>
+
+  <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+
+  <div class="collage">
+    <figure class="slot reveal" style="--d: 0s"><figcaption>Photo 1<br><small>images/photo-1.jpg</small></figcaption><img src="images/photo-1.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+    <figure class="slot reveal" style="--d: .12s"><figcaption>Photo 2<br><small>images/photo-2.jpg</small></figcaption><img src="images/photo-2.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+    <figure class="slot reveal" style="--d: .24s"><figcaption>Photo 3<br><small>images/photo-3.jpg</small></figcaption><img src="images/photo-3.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+  </div>
+
+  <section class="section venue" id="venue" aria-labelledby="venue-title">
+    <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 49%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--left" style="top: 81%" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="container">
+      <img class="title-icon reveal" src="images/icons/icon-church.png" alt="" aria-hidden="true">
+      <h2 class="reveal" id="venue-title">Ceremony and Reception</h2>
+      <p class="venue__name reveal">Don Conrado Winery &amp; Beach House</p>
+      <p class="venue__addr reveal">Purok 6 Bagbag, Bauang, La Union</p>
+      <figure class="slot slot--natural venue__photo reveal"><figcaption>Photo 6<br><small>images/photo-6.jpg</small></figcaption><img src="images/photo-6.jpg" alt="Don Conrado Winery and Beach House" loading="lazy"></figure>
+      <div class="map reveal">
+        <iframe title="Map of Don Conrado Winery and Beach House" src="https://www.google.com/maps?q=Don+Conrado+Winery+%26+Beach+House,+Bauang,+La+Union&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <script>
+      // A cross-origin map iframe takes focus inside itself and stops matching
+      // :focus, so mirror its focus state onto a class for the visible ring.
+      (function () {
+        var frame = document.querySelector('.map iframe'), pending = 0;
+        if (!frame) return;
+        function sync() { frame.classList.toggle('is-focused', document.activeElement === frame); }
+        function soon() { clearTimeout(pending); pending = setTimeout(sync, 0); }
+        window.addEventListener('blur', soon);
+        window.addEventListener('focus', sync);
+        document.addEventListener('focusin', sync);
+        document.addEventListener('focusout', soon);
+      })();
+      </script>
+      <a class="btn" href="https://maps.app.goo.gl/8Tmsgyc1acSWCwXJ9" target="_blank" rel="noopener">Open in Google Maps</a>
+      <figure class="qr reveal">
+        <img src="images/map-qr.png" width="360" height="360" alt="QR code to the venue location" loading="lazy">
+        <figcaption>Scan for directions</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <figure class="slot slot--wide"><figcaption>Photo 4<br><small>images/photo-4.jpg</small></figcaption><img src="images/photo-4.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+
+  <section class="section section--band attire" id="attire" aria-labelledby="attire-title">
+    <div class="fl-anchor fl-anchor--right" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="container attire__inner">
+      <img class="title-icon title-icon--attire reveal" src="images/icons/icon-attire.png" alt="" aria-hidden="true">
+      <h2 class="reveal" id="attire-title">Attire</h2>
+      <p class="attire__lead reveal">Kindly wear semi-formal with any of these pastel colors:</p>
+      <ul class="swatches">
+        <li class="swatch-item reveal" style="--d: 0s">
+          <span class="swatch swatch--yellow" aria-hidden="true"></span>
+          <span class="sr">Yellow</span>
+        </li>
+        <li class="swatch-item reveal" style="--d: .12s">
+          <span class="swatch swatch--rose" aria-hidden="true"></span>
+          <span class="sr">Rose</span>
+        </li>
+        <li class="swatch-item reveal" style="--d: .24s">
+          <span class="swatch swatch--sage" aria-hidden="true"></span>
+          <span class="sr">Sage</span>
+        </li>
+        <li class="swatch-item reveal" style="--d: .36s">
+          <span class="swatch swatch--blue" aria-hidden="true"></span>
+          <span class="sr">Blue</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+    <section class="section entourage" id="entourage" aria-labelledby="entourage-title">
+    <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 26%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--left" style="top: 50%" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 75%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="container">
+      <div class="section__head">
+        <img class="title-icon reveal" src="images/icons/icon-arch.png" alt="" aria-hidden="true">
+        <h2 class="reveal" id="entourage-title">Entourage</h2>
+      </div>
+
+      <div class="entourage__grid">
+        <article class="entourage__group reveal" style="--d: 0s">
+          <h3>Best Man</h3>
+          <p>Leonard John Dela Cruz</p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .12s">
+          <h3>Maids of Honor</h3>
+          <p>Mylene Buya &amp; Fredalyn Panilo</p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .24s">
+          <h3>Master of Ceremonies</h3>
+          <p>Mr. Mark L. Gonzales</p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .36s">
+          <h3>Secondary Sponsors</h3>
+          <dl class="roles">
+            <div><dt>Candle</dt><dd><span class="nm">Jennylyn Macaling</span>, <span class="nm">Von Erich Luzada</span></dd></div>
+            <div><dt>Veil</dt><dd><span class="nm">Sorelle Joy Esican</span>, <span class="nm">Hiver Valle</span></dd></div>
+            <div><dt>Cord</dt><dd><span class="nm">Jenny Osay</span>, <span class="nm">Levin Dwytte Motio</span></dd></div>
+          </dl>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: 0s">
+          <h3>Groomsmen</h3>
+          <p class="stack"><span class="nm">Griffyndor Clint Mader-an</span><span class="nm">Raymond Bumina-ang</span><span class="nm">Kendrick Neri</span><span class="nm">John Lymar Ngayos</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .12s">
+          <h3>Bridesmaids</h3>
+          <p class="stack"><span class="nm">Alija Dela Cruz</span><span class="nm">Shaira Joy Abaya</span><span class="nm">Abegail Dalang</span><span class="nm">Faith Japhia Agwilang</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .24s">
+          <h3>Bearers</h3>
+          <dl class="roles">
+            <div><dt>Ring</dt><dd><span class="nm">Derick Osay</span></dd></div>
+            <div><dt>Coin</dt><dd><span class="nm">McKhint Lee Taplin</span></dd></div>
+            <div><dt>Bible</dt><dd><span class="nm">Radion Vash Esican</span></dd></div>
+          </dl>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .36s">
+          <h3>Flower Girls</h3>
+          <p class="stack"><span class="nm">Sarita Aadra Panganiban</span><span class="nm">Julienne Kellina Danielle Langawin</span><span class="nm">Farrah Mori Mina</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="container">
+      <div class="section__head">
+        <img class="title-icon reveal" src="images/icons/icon-camera.png" alt="" aria-hidden="true">
+        <h2 class="reveal" id="gallery-title">Photo Gallery</h2>
+      </div>
+      <div class="gallery__well">
+        <p>Photos will appear here</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  // After the wedding the gallery moves up to sit directly under the hero.
+  (function () {
+    if (!document.documentElement.classList.contains('is-after')) return;
+    var gallery = document.getElementById('gallery'), save = document.querySelector('.save');
+    if (gallery && save && save.parentNode) save.parentNode.insertBefore(gallery, save);
+  })();
+  </script>
+
+    <div class="fl-anchor fl-anchor--right" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+
+    <section class="section gifts" id="gifts" aria-labelledby="gifts-title">
+    <div class="container gifts__split">
+      <div class="gifts__text">
+        <img class="title-icon reveal" src="images/icons/icon-gift.png" alt="" aria-hidden="true">
+        <h2 class="reveal" id="gifts-title">Online Gifts</h2>
+        <p class="gifts__note reveal">Scan with your banking or e-wallet app (InstaPay).</p>
+        <button class="btn reveal" id="giftToggle" type="button" aria-expanded="false" aria-controls="giftPanel">Show gift QR</button>
+      </div>
+      <figure class="gifts__figure" id="giftPanel" hidden>
+        <img src="images/gift-qr.png" width="640" height="740" alt="InstaPay QR code for Luigi and Lovelyn" loading="lazy">
+        <a class="gifts__save" href="images/gift-qr.png" download="gift-qr.png">Save QR</a>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="player reveal" id="player" aria-label="Music player">
+      <audio id="song" src="music/song.mp3" preload="metadata" loop></audio>
+      <p class="player__hint" id="playText">Tap the heart</p>
+      <input class="player__seek" id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek through the song" disabled>
+      <button class="player__btn" id="playBtn" type="button" aria-label="Play music" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1.200 8.400 3.200 5 6.600 5c2 0 3.500 1.100 5.400 3.200C13.900 6.100 15.400 5 17.400 5c3.400 0 5.400 3.400 4.100 6.800C19.500 16.400 12 21 12 21z"/></svg>
+      </button>
+      <div class="player__vol" id="volRow">
+        <svg class="player__speaker" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+        <input class="player__volume" id="volume" type="range" min="0" max="100" step="1" value="30" aria-label="Volume" style="--p: 30%">
+      </div>
+    </div>
+  </div>
+  <figure class="slot slot--wide slot--fade-top"><figcaption>Photo 5<br><small>images/photo-5.jpg</small></figcaption><img src="images/photo-5.jpg" width="1152" height="2048" alt="Luigi and Lovelyn" loading="lazy"></figure>
+</footer>
+
+<script>
+// Countdown (Philippine time)
+(function () {
+  var target = new Date('2027-01-30T14:00:00+08:00').getTime();
+  var el = { d: document.getElementById('cd-d'), h: document.getElementById('cd-h'), m: document.getElementById('cd-m'), s: document.getElementById('cd-s') };
+  function tick() {
+    var t = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    el.d.textContent = Math.floor(t / 86400);
+    el.h.textContent = Math.floor(t % 86400 / 3600);
+    el.m.textContent = Math.floor(t % 3600 / 60);
+    el.s.textContent = t % 60;
+  }
+  // After the wedding the section is hidden, so the timer is never started.
+  if (document.documentElement.classList.contains('is-after')) return;
+  tick(); setInterval(tick, 1000);
+})();
+
+// Music player: seek bar, volume and first-touch autoplay. No Web Audio is used.
+(function () {
+  var audio = document.getElementById('song'), btn = document.getElementById('playBtn'),
+      text = document.getElementById('playText'), box = document.getElementById('player'),
+      seek = document.getElementById('seek'), vol = document.getElementById('volume'),
+      volRow = document.getElementById('volRow'), dragging = false;
+
+  function set(on) {
+    btn.setAttribute('aria-pressed', on); btn.classList.toggle('is-on', on);
+    btn.setAttribute('aria-label', on ? 'Pause music' : 'Play music');
+    text.textContent = on ? 'Now playing' : 'Tap the heart';
+  }
+
+  // Start at 30% volume. iPhones ignore audio.volume, so hide the slider there.
+  audio.volume = 0.3;
+  if (vol && volRow) {
+    if (Math.abs(audio.volume - 0.3) < 0.001) {
+      vol.style.setProperty('--p', vol.value + '%');
+      vol.addEventListener('input', function () {
+        audio.volume = vol.value / 100;
+        vol.style.setProperty('--p', vol.value + '%');
+      });
+    } else {
+      volRow.hidden = true;
+    }
+  }
+
+  function start() {
+    var p;
+    try { p = audio.play(); } catch (e) { p = Promise.reject(e); }
+    return Promise.resolve(p).then(function () { set(true); });
+  }
+
+  // Try to play on load. If the browser blocks it, start on the first tap,
+  // click or key press, then drop the listeners. A heart pause stays paused.
+  var auto = true, armed = false, userPaused = false,
+      events = ['pointerdown', 'touchend', 'keydown', 'click'];
+
+  function arm() {
+    if (!auto || armed || userPaused) return;
+    armed = true;
+    events.forEach(function (t) { window.addEventListener(t, onGesture, true); });
+  }
+  function disarm() {
+    auto = false;
+    if (!armed) return;
+    armed = false;
+    events.forEach(function (t) { window.removeEventListener(t, onGesture, true); });
+  }
+  function onGesture(e) {
+    if (!auto) return;
+    if (userPaused || !audio.paused) { disarm(); return; }
+    // The heart starts the song from its own click handler, so that the same
+    // gesture does not toggle it straight back off.
+    var onHeart = btn.contains(e.target);
+    if (onHeart && (e.type !== 'keydown' || e.key === 'Enter' || e.key === ' ')) return;
+    start().then(disarm).catch(function () { /* keep listening for the next event */ });
+  }
+
+  btn.addEventListener('click', function () {
+    disarm();
+    if (audio.paused) start().catch(function () { text.textContent = 'Music unavailable'; });
+    else { audio.pause(); userPaused = true; set(false); }
+  });
+
+  // Keep the heart in step no matter who starts or stops the song, including
+  // the opening cover's button.
+  audio.addEventListener('play', function () { set(true); disarm(); });
+  audio.addEventListener('pause', function () { set(false); });
+
+  arm();
+  start().then(disarm).catch(function () { /* blocked: armed above */ });
+
+  function paint() { seek.style.setProperty('--p', (seek.max > 0 ? seek.value / seek.max * 100 : 0) + '%'); }
+  audio.addEventListener('loadedmetadata', function () { seek.max = audio.duration || 100; seek.disabled = false; paint(); });
+  audio.addEventListener('timeupdate', function () { if (!dragging) { seek.value = audio.currentTime; paint(); } });
+  seek.addEventListener('input', function () { dragging = true; paint(); });
+  seek.addEventListener('change', function () { audio.currentTime = parseFloat(seek.value); dragging = false; });
+  audio.addEventListener('error', function () {
+    if (location.protocol === 'file:') text.textContent = 'Add music/song.mp3'; else box.hidden = true;
+  });
+
+  // Empty photo slots show a label on your computer and are hidden on the live site.
+  document.querySelectorAll('.slot img').forEach(function (img) {
+    function missing() { var s = img.closest('.slot'); img.remove(); if (location.protocol !== 'file:') s.remove(); }
+    if (img.complete && !img.naturalWidth) missing(); else img.addEventListener('error', missing);
+  });
+})();
+
+// Opening cover: the button starts the music inside the tap, fades the cover
+// out, then puts it away and unlocks the page.
+(function () {
+  var cover = document.getElementById('cover'), open = document.getElementById('coverOpen');
+  if (!cover) return;
+  var root = document.documentElement;
+
+  // No cover was armed (reduced motion): take it out and leave the page alone.
+  if (!root.classList.contains('has-cover')) {
+    cover.remove();
+    return;
+  }
+  if (!open) return;
+
+  // Hold focus on the cover's one control while the page behind it is inert.
+  var main = document.getElementById('main'), footer = document.querySelector('.footer');
+  if (main) main.inert = true;
+  if (footer) footer.inert = true;
+  function trapTab(e) {
+    if (e.key === 'Tab' && !open.disabled) {
+      e.preventDefault();
+      open.focus({ preventScroll: true });
+    }
+  }
+  document.addEventListener('keydown', trapTab, true);
+
+  open.focus({ preventScroll: true });
+
+  open.addEventListener('click', function () {
+    open.disabled = true;
+
+    // Music starts inside the tap itself, at 30%.
+    var audio = document.getElementById('song');
+    if (audio) {
+      audio.volume = 0.3;
+      try {
+        var playing = audio.play();
+        if (playing && playing.catch) playing.catch(function () {});
+      } catch (e) {}
+    }
+
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    cover.classList.add('is-closing');
+    setTimeout(function () {
+      document.removeEventListener('keydown', trapTab, true);
+      if (main) main.inert = false;
+      if (footer) footer.inert = false;
+      cover.remove();
+      root.classList.remove('has-cover');
+    }, reduced ? 0 : 600);
+  }, { once: true });
+})();
+
+// Online gifts: the QR code stays hidden until a guest asks for it.
+(function () {
+  var btn = document.getElementById('giftToggle'), panel = document.getElementById('giftPanel');
+  if (!btn || !panel) return;
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    btn.textContent = open ? 'Show gift QR' : 'Hide gift QR';
+    panel.hidden = open;
+  });
+})();
+</script>
+<script>
+// Photo gallery: albums from the Apps Script endpoint, with a full-screen viewer.
+(function () {
+  var GALLERY_URL = 'https://script.google.com/macros/s/AKfycbxxlhLYq4T-Y8pJ33aLurRs_kg25_GQgoXjqfWl1tgrwjI5zzf3TbCGADAdwbFxN4WpSA/exec';
+  var FIRST_BATCH = 12;
+  var well = document.querySelector('#gallery .gallery__well');
+  if (!well) return;
+
+  function cleanTitle(title) {
+    var raw = String(title == null ? '' : title).trim();
+    var clean = raw.replace(/^\d+\s+/, '').trim();
+    return clean || raw || 'Photos';
+  }
+  function thumbUrl(id) { return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w600'; }
+  function fullUrl(id) { return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w2000'; }
+  function downloadUrl(id) { return 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(id); }
+
+  function showState(text, withRetry) {
+    well.classList.remove('is-albums');
+    well.textContent = '';
+    var box = document.createElement('div');
+    box.className = 'gallery__state';
+    var msg = document.createElement('p');
+    msg.textContent = text;
+    box.appendChild(msg);
+    if (withRetry) {
+      var retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'btn gallery__retry';
+      retry.textContent = 'Retry';
+      retry.addEventListener('click', load);
+      box.appendChild(retry);
+    }
+    well.appendChild(box);
+  }
+
+  function normalize(data) {
+    var list = data && Array.isArray(data.albums) ? data.albums : [];
+    return list.map(function (album) {
+      var photos = (album && Array.isArray(album.photos) ? album.photos : []).filter(function (id) {
+        return typeof id === 'string' && id !== '';
+      });
+      return { title: cleanTitle(album && album.title), photos: photos };
+    }).filter(function (album) { return album.photos.length > 0; });
+  }
+
+  function load() {
+    well.setAttribute('aria-busy', 'true');
+    showState('Loading photos...', false);
+    fetch(GALLERY_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('Gallery request failed: ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        well.removeAttribute('aria-busy');
+        var albums = normalize(data);
+        if (!albums.length) { showState('Photos will appear here', false); return; }
+        renderAlbums(albums);
+      })
+      .catch(function () {
+        well.removeAttribute('aria-busy');
+        showState('Photos could not load', true);
+      });
+  }
+
+  // ----- full-screen viewer -----
+  var viewer, vImg, vCount, vDl, vClose, vPrev, vNext, vAlbum = null, vIndex = 0, lastFocus = null;
+
+  function buildViewer() {
+    viewer = document.createElement('div');
+    viewer.className = 'viewer';
+    viewer.hidden = true;
+    viewer.setAttribute('role', 'dialog');
+    viewer.setAttribute('aria-modal', 'true');
+    viewer.setAttribute('aria-label', 'Photo viewer');
+    viewer.innerHTML =
+      '<div class="viewer__bar">' +
+        '<span class="viewer__count" aria-hidden="true"></span>' +
+        '<span class="viewer__actions">' +
+          '<a class="viewer__download" href="#" target="_blank" rel="noopener">Download</a>' +
+          '<button class="viewer__close" type="button" aria-label="Close viewer">' +
+            '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
+          '</button>' +
+        '</span>' +
+      '</div>' +
+      '<figure class="viewer__stage"></figure>' +
+      '<button class="viewer__nav viewer__nav--prev" type="button" aria-label="Previous photo">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>' +
+      '</button>' +
+      '<button class="viewer__nav viewer__nav--next" type="button" aria-label="Next photo">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>' +
+      '</button>';
+    document.body.appendChild(viewer);
+
+    // The stage image is created rather than templated so it only exists in the live viewer.
+    vImg = document.createElement('img');
+    vImg.className = 'viewer__img';
+    vImg.alt = '';
+    viewer.querySelector('.viewer__stage').appendChild(vImg);
+    vCount = viewer.querySelector('.viewer__count');
+    vDl = viewer.querySelector('.viewer__download');
+    vClose = viewer.querySelector('.viewer__close');
+    vPrev = viewer.querySelector('.viewer__nav--prev');
+    vNext = viewer.querySelector('.viewer__nav--next');
+
+    vClose.addEventListener('click', closeViewer);
+    vPrev.addEventListener('click', function () { step(-1); });
+    vNext.addEventListener('click', function () { step(1); });
+
+    // Swipe left / right on touch screens.
+    var tracking = false, startX = 0, startY = 0;
+    viewer.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) { tracking = false; return; }
+      tracking = true;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+    viewer.addEventListener('touchend', function (e) {
+      if (!tracking || !e.changedTouches.length) return;
+      tracking = false;
+      var dx = e.changedTouches[0].clientX - startX;
+      var dy = e.changedTouches[0].clientY - startY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) <= Math.abs(dy)) return;
+      step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    viewer.addEventListener('touchcancel', function () { tracking = false; }, { passive: true });
+  }
+
+  function showPhoto(index) {
+    var total = vAlbum.photos.length;
+    vIndex = ((index % total) + total) % total;
+    var id = vAlbum.photos[vIndex];
+    vImg.src = fullUrl(id);
+    vImg.alt = 'Photo ' + (vIndex + 1) + ' of ' + total + ' in ' + vAlbum.title;
+    vCount.textContent = (vIndex + 1) + ' / ' + total;
+    vDl.href = downloadUrl(id);
+  }
+
+  function step(dir) {
+    if (!vAlbum || vAlbum.photos.length < 2) return;
+    showPhoto(vIndex + dir);
+  }
+
+  function openViewer(album, index, opener) {
+    if (!viewer) buildViewer();
+    vAlbum = album;
+    lastFocus = opener || document.activeElement;
+    vPrev.hidden = vNext.hidden = album.photos.length < 2;
+    document.documentElement.classList.add('is-viewing');
+    viewer.hidden = false;
+    document.addEventListener('keydown', onKey);
+    showPhoto(index);
+    vClose.focus({ preventScroll: true });
+  }
+
+  function closeViewer() {
+    if (!viewer || viewer.hidden) return;
+    viewer.hidden = true;
+    document.documentElement.classList.remove('is-viewing');
+    document.removeEventListener('keydown', onKey);
+    vImg.removeAttribute('src');
+    vAlbum = null;
+    var target = lastFocus;
+    lastFocus = null;
+    if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+  }
+
+  function trapFocus(e) {
+    var items = [].slice.call(viewer.querySelectorAll('a[href], button')).filter(function (el) {
+      return !el.hidden && el.getClientRects().length > 0;
+    });
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey) {
+      if (document.activeElement === first || !viewer.contains(document.activeElement)) { e.preventDefault(); last.focus(); }
+    } else if (document.activeElement === last) {
+      e.preventDefault(); first.focus();
+    }
+  }
+
+  function onKey(e) {
+    if (e.key === 'Escape') { e.preventDefault(); closeViewer(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    else if (e.key === 'Tab') { trapFocus(e); }
+  }
+
+  // ----- albums -----
+  function buildAlbum(album) {
+    var block = document.createElement('div');
+    block.className = 'album';
+
+    var heading = document.createElement('h3');
+    heading.className = 'album__title';
+    heading.textContent = album.title;
+    block.appendChild(heading);
+
+    var grid = document.createElement('ul');
+    grid.className = 'album__grid';
+    block.appendChild(grid);
+
+    var shown = 0, moreRow = null;
+
+    function addPhoto(index) {
+      var id = album.photos[index];
+      var item = document.createElement('li');
+      item.className = 'album__item';
+      var thumb = document.createElement('button');
+      thumb.type = 'button';
+      thumb.className = 'album__thumb';
+      thumb.setAttribute('aria-label', 'Open photo ' + (index + 1) + ' of ' + album.photos.length + ' in ' + album.title);
+      var img = document.createElement('img');
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.src = thumbUrl(id);
+      img.addEventListener('error', function () {
+        if (img.dataset.retried) { thumb.classList.add('is-failed'); return; }
+        img.dataset.retried = '1';
+        img.src = thumbUrl(id) + '&retry=1';
+      });
+      thumb.appendChild(img);
+      thumb.addEventListener('click', function () { openViewer(album, index, thumb); });
+      item.appendChild(thumb);
+      grid.appendChild(item);
+    }
+
+    function reveal(count) {
+      var end = Math.min(album.photos.length, shown + count);
+      for (; shown < end; shown++) addPhoto(shown);
+      if (moreRow && shown >= album.photos.length) { moreRow.remove(); moreRow = null; }
+    }
+
+    if (album.photos.length > FIRST_BATCH) {
+      moreRow = document.createElement('div');
+      moreRow.className = 'gallery__more-row';
+      var moreBtn = document.createElement('button');
+      moreBtn.type = 'button';
+      moreBtn.className = 'btn gallery__more';
+      moreBtn.textContent = 'Show more';
+      moreBtn.addEventListener('click', function () { reveal(album.photos.length); });
+      moreRow.appendChild(moreBtn);
+    }
+
+    reveal(FIRST_BATCH);
+    if (moreRow) block.appendChild(moreRow);
+    return block;
+  }
+
+  function renderAlbums(albums) {
+    well.textContent = '';
+    well.classList.add('is-albums');
+    albums.forEach(function (album) { well.appendChild(buildAlbum(album)); });
+  }
+
+  load();
+})();
+</script>
+<script>
+// Background florals: depth parallax. Each flower scrolls at 0.25 of the page
+// speed, measured from where it sits on screen, so it never drifts away.
+(function () {
+  var anchors = Array.prototype.slice.call(document.querySelectorAll('.fl-anchor'));
+  if (!anchors.length) return;
+  var imgs = anchors.map(function (a) { return a.querySelector('.fl'); });
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var pending = false;
+
+  function clear() {
+    imgs.forEach(function (img) { if (img) img.style.removeProperty('--py'); });
+  }
+
+  function update() {
+    pending = false;
+    if (reduced.matches) return;
+    var vh = window.innerHeight;
+    for (var i = 0; i < anchors.length; i++) {
+      var rect = anchors[i].getBoundingClientRect();
+      if (rect.top < -1000 || rect.top > vh + 1000) continue;
+      var center = rect.top + 240;
+      var offset = (vh / 2 - center) * 0.25;
+      if (imgs[i]) imgs[i].style.setProperty('--py', offset.toFixed(2) + 'px');
+    }
+  }
+
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(update);
+  }
+
+  function onMotionChange() {
+    if (reduced.matches) clear(); else schedule();
+  }
+
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  if (reduced.addEventListener) reduced.addEventListener('change', onMotionChange);
+  schedule();
+})();
+</script>
+</body>
+</html>
