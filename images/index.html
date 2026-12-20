@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luigi and Lovelyn, January 30, 2027</title>
+<meta name="description" content="The wedding of Luigi Dela Cruz and Lovelyn Pandoyos on January 30, 2027 at Don Conrado Winery &amp; Beach House, Bauang, La Union.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+window.scrollTo(0, 0);
+
+// After the wedding the page switches to a thank-you view. Decided here,
+// before the body renders, so the countdown never flashes on screen.
+(function () {
+  var after = Date.now() >= new Date('2027-01-31T00:00:00+08:00').getTime()
+    || /[?&]after=1(?:&|$)/.test(location.search);
+  if (after) document.documentElement.classList.add('is-after');
+})();
+
+// The opening cover is armed whenever this script runs. Without this class
+// the cover stays hidden, so the page is fully usable with JavaScript off.
+(function () {
+  var root = document.documentElement;
+  root.classList.add('has-cover');
+  root.style.overflow = 'hidden';
+
+  // A fragment in the URL can still scroll the page after the head runs.
+  // Put the page back at the top once everything has loaded, before the tap.
+  window.addEventListener('load', function () {
+    if (!root.classList.contains('has-cover')) return;
+    var behavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = behavior;
+  });
+})();
+</script>
+<script>
+// Scroll reveals: hidden only when JS is running, so no-JS visitors see everything.
+(function () {
+  document.documentElement.classList.add('js');
+
+  function initReveals() {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      for (var i = 0; i < items.length; i++) items[i].classList.add('is-in');
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (item) { observer.observe(item); });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initReveals);
+  else initReveals();
+})();
+</script>
+</head>
+<body>
+<div class="cover" id="cover" role="dialog" aria-modal="true" aria-label="Welcome">
+  <div class="cover__inner">
+    <p class="cover__names">Luigi &amp; Lovelyn</p>
+    <button class="btn cover__open" id="coverOpen" type="button">Tap to open</button>
+  </div>
+</div>
+<div class="page" id="page">
+<main id="main">
+  <section class="hero" id="top" aria-label="Luigi and Lovelyn">
+    <h1 class="sr">Luigi and Lovelyn</h1>
+    <img class="hero__photo" src="images/hero.jpg" width="1542" height="1247" alt="Luigi and Lovelyn. Together with our families, we invite you to celebrate with us!" fetchpriority="high">
+  </section>
+
+  <section class="section save" aria-labelledby="count-title">
+    <img class="floral floral--left" src="images/floral-left.png" alt="">
+    <img class="floral floral--right" src="images/floral-right.png" alt="">
+    <div class="container save__inner">
+      <h2 class="reveal" id="count-title">Countdown to Our Big Day</h2>
+      <div class="count" id="count" role="timer" aria-live="off">
+        <div><b id="cd-d">--</b><span>Days</span></div>
+        <div><b id="cd-h">--</b><span>Hours</span></div>
+        <div><b id="cd-m">--</b><span>Minutes</span></div>
+        <div><b id="cd-s">--</b><span>Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section savedate" id="savedate" aria-labelledby="savedate-title">
+    <div class="bd" aria-hidden="true"><img class="bd__img bd--lt" src="images/floral-left.png" alt=""><img class="bd__img bd--rb" src="images/floral-right.png" alt=""></div>
+    <div class="container save__inner">
+      <img class="title-icon reveal" src="images/icons/icon-calendar.png" alt="" aria-hidden="true">
+      <h2 class="save__title reveal" id="savedate-title">Save the Date</h2>
+      <div class="cal reveal" role="img" aria-label="Calendar for January 2027, Saturday the 30th is circled with a heart">
+        <p class="cal__month">January 2027</p>
+        <div class="cal__grid">
+          <span class="cal__dow">Su</span><span class="cal__dow">Mo</span><span class="cal__dow">Tu</span><span class="cal__dow">We</span><span class="cal__dow">Th</span><span class="cal__dow">Fr</span><span class="cal__dow">Sa</span>
+          <span class="cal__day" style="grid-column-start:6">1</span><span class="cal__day">2</span><span class="cal__day">3</span><span class="cal__day">4</span><span class="cal__day">5</span><span class="cal__day">6</span><span class="cal__day">7</span><span class="cal__day">8</span><span class="cal__day">9</span><span class="cal__day">10</span><span class="cal__day">11</span><span class="cal__day">12</span><span class="cal__day">13</span><span class="cal__day">14</span><span class="cal__day">15</span><span class="cal__day">16</span><span class="cal__day">17</span><span class="cal__day">18</span><span class="cal__day">19</span><span class="cal__day">20</span><span class="cal__day">21</span><span class="cal__day">22</span><span class="cal__day">23</span><span class="cal__day">24</span><span class="cal__day">25</span><span class="cal__day">26</span><span class="cal__day">27</span><span class="cal__day">28</span><span class="cal__day">29</span><span class="cal__day cal__day--on">30</span><span class="cal__day">31</span>
+        </div>
+        <p class="cal__note">2:00 in the Afternoon</p>
+      </div>
+      <a class="btn" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FLuigi%20and%20Lovelyn%2F%2FWedding%2F%2FEN%0D%0ACALSCALE%3AGREGORIAN%0D%0AMETHOD%3APUBLISH%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aluigi-lovelyn-wedding-20270130%40luigi-lovelyn%0D%0ADTSTAMP%3A20261216T000000Z%0D%0ADTSTART%3A20270130T060000Z%0D%0ADTEND%3A20270130T100000Z%0D%0ASUMMARY%3ALuigi%20and%20Lovelyn's%20Wedding%0D%0ALOCATION%3ADon%20Conrado%20Winery%20%26%20Beach%20House%5C%2C%20Purok%206%20Bagbag%5C%2C%20Bauang%5C%2C%20La%20Union%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="luigi-lovelyn-wedding.ics">Add to calendar</a>
+    </div>
+  </section>
+
+  <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+
+  <div class="collage">
+    <figure class="slot reveal" style="--d: 0s"><figcaption>Photo 1<br><small>images/photo-1.jpg</small></figcaption><img src="images/photo-1.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+    <figure class="slot reveal" style="--d: .12s"><figcaption>Photo 2<br><small>images/photo-2.jpg</small></figcaption><img src="images/photo-2.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+    <figure class="slot reveal" style="--d: .24s"><figcaption>Photo 3<br><small>images/photo-3.jpg</small></figcaption><img src="images/photo-3.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+  </div>
+
+  <section class="section venue" id="venue" aria-labelledby="venue-title">
+    <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 49%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--left" style="top: 81%" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="container">
+      <img class="title-icon reveal" src="images/icons/icon-church.png" alt="" aria-hidden="true">
+      <h2 class="reveal" id="venue-title">Ceremony and Reception</h2>
+      <p class="venue__name reveal">Don Conrado Winery &amp; Beach House</p>
+      <p class="venue__addr reveal">Purok 6 Bagbag, Bauang, La Union</p>
+      <figure class="slot slot--natural venue__photo reveal"><figcaption>Photo 6<br><small>images/photo-6.jpg</small></figcaption><img src="images/photo-6.jpg" alt="Don Conrado Winery and Beach House" loading="lazy"></figure>
+      <figure class="slot slot--natural venue__photo"><figcaption>Photo 7<br><small>images/photo-7.jpg</small></figcaption><img src="images/photo-7.jpg" alt="Don Conrado Winery and Beach House" loading="lazy"></figure>
+      <script>
+      // Photo 7 is optional: if the file is missing, hide the whole figure (no placeholder or gap).
+      (function () {
+        var imgs = document.querySelectorAll('figure img');
+        for (var i = 0; i < imgs.length; i++) {
+          var img = imgs[i];
+          if (!/photo-7\.jpg$/.test(img.getAttribute('src') || '')) continue;
+          var figure = img.closest ? img.closest('figure') : img.parentNode;
+          if (!figure) continue;
+          function hide() { figure.style.display = 'none'; }
+          img.addEventListener('error', hide);
+          img.loading = 'eager';
+          if (img.complete && img.naturalWidth === 0) hide();
+        }
+      })();
+      </script>
+      <div class="map reveal">
+        <iframe title="Map of Don Conrado Winery and Beach House" src="https://www.google.com/maps?q=Don+Conrado+Winery+%26+Beach+House,+Bauang,+La+Union&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <script>
+      // A cross-origin map iframe takes focus inside itself and stops matching
+      // :focus, so mirror its focus state onto a class for the visible ring.
+      (function () {
+        var frame = document.querySelector('.map iframe'), pending = 0;
+        if (!frame) return;
+        function sync() { frame.classList.toggle('is-focused', document.activeElement === frame); }
+        function soon() { clearTimeout(pending); pending = setTimeout(sync, 0); }
+        window.addEventListener('blur', soon);
+        window.addEventListener('focus', sync);
+        document.addEventListener('focusin', sync);
+        document.addEventListener('focusout', soon);
+      })();
+      </script>
+      <a class="btn" href="https://maps.app.goo.gl/8Tmsgyc1acSWCwXJ9" target="_blank" rel="noopener">Open in Google Maps</a>
+      <figure class="qr reveal">
+        <img src="images/map-qr.png" width="360" height="360" alt="QR code to the venue location" loading="lazy">
+        <figcaption>Scan for directions</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <figure class="slot slot--wide"><figcaption>Photo 4<br><small>images/photo-4.jpg</small></figcaption><img src="images/photo-4.jpg" alt="Luigi and Lovelyn" loading="lazy"></figure>
+
+  <section class="section section--band attire" id="attire" aria-labelledby="attire-title">
+    <div class="bd" aria-hidden="true"><img class="bd__img bd--rt" src="images/floral-right.png" alt=""></div>
+    <div class="container attire__inner">
+      <img class="title-icon title-icon--attire reveal" src="images/icons/icon-attire.png" alt="" aria-hidden="true">
+      <h2 class="reveal" id="attire-title">Attire</h2>
+      <p class="attire__lead reveal">Kindly wear semi-formal with any of these pastel colors:</p>
+      <ul class="swatches">
+        <li class="swatch-item reveal" style="--d: 0s">
+          <span class="swatch swatch--yellow" aria-hidden="true"></span>
+          <span class="sr">Yellow</span>
+        </li>
+        <li class="swatch-item reveal" style="--d: .12s">
+          <span class="swatch swatch--rose" aria-hidden="true"></span>
+          <span class="sr">Rose</span>
+        </li>
+        <li class="swatch-item reveal" style="--d: .24s">
+          <span class="swatch swatch--sage" aria-hidden="true"></span>
+          <span class="sr">Sage</span>
+        </li>
+        <li class="swatch-item reveal" style="--d: .36s">
+          <span class="swatch swatch--blue" aria-hidden="true"></span>
+          <span class="sr">Blue</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+    <section class="section entourage" id="entourage" aria-labelledby="entourage-title">
+    <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 26%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--left" style="top: 50%" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 75%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+    <div class="container">
+      <div class="section__head">
+        <img class="title-icon reveal" src="images/icons/icon-arch.png" alt="" aria-hidden="true">
+        <h2 class="reveal" id="entourage-title">Entourage</h2>
+      </div>
+
+      <div class="entourage__grid">
+        <article class="entourage__group reveal" style="--d: 0s">
+          <button type="button" id="ps-open" class="ps-open" aria-haspopup="dialog" aria-controls="ps-dialog">
+            <span class="ps-open__title">Principal Sponsors</span>
+            <span class="ps-open__hint">Tap to see the list ›</span>
+          </button>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .36s">
+          <h3>Secondary Sponsors</h3>
+          <dl class="roles">
+            <div><dt>Candle</dt><dd><span class="nm">Jennylyn Macaling</span>, <span class="nm">Von Erich Luzada</span></dd></div>
+            <div><dt>Veil</dt><dd><span class="nm">Sorelle Joy Esican</span>, <span class="nm">Hiver Valle</span></dd></div>
+            <div><dt>Cord</dt><dd><span class="nm">Jenny Osay</span>, <span class="nm">Levin Dwytte Motio</span></dd></div>
+          </dl>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: 0s">
+          <h3>Best Man</h3>
+          <p>Leonard John Dela Cruz</p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .12s">
+          <h3>Maids of Honor</h3>
+          <p>Mylene Buya &amp; Fredalyn Panilo</p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: 0s">
+          <h3>Groomsmen</h3>
+          <p class="stack"><span class="nm">Griffyndor Clint Mader-an</span><span class="nm">Raymond Bumina-ang</span><span class="nm">Kendrick Neri</span><span class="nm">John Lymar Ngayos</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .12s">
+          <h3>Bridesmaids</h3>
+          <p class="stack"><span class="nm">Alija Dela Cruz</span><span class="nm">Shaira Joy Abaya</span><span class="nm">Abegail Dalang</span><span class="nm">Faith Japhia Agwilang</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .24s">
+          <h3>Bearers</h3>
+          <dl class="roles">
+            <div><dt>Ring</dt><dd><span class="nm">Derick Osay</span></dd></div>
+            <div><dt>Coin</dt><dd><span class="nm">McKhint Lee Taplin</span></dd></div>
+            <div><dt>Bible</dt><dd><span class="nm">Radion Vash Esican</span></dd></div>
+          </dl>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .36s">
+          <h3>Flower Girls</h3>
+          <p class="stack"><span class="nm">Sarita Aadra Panganiban</span><span class="nm">Julienne Kellina Danielle Langawin</span><span class="nm">Farrah Mori Mina</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .24s">
+          <h3>Parents of the Groom</h3>
+          <p class="stack"><span class="nm">Larry Dela Cruz (+)</span><span class="nm">Liahona Dela Cruz</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .36s">
+          <h3>Parents of the Bride</h3>
+          <p class="stack"><span class="nm">Ramon Singol</span><span class="nm">Marlyn Pandoyos</span></p>
+        </article>
+
+        <article class="entourage__group entourage__group--mc reveal" style="--d: .24s">
+          <h3>Master of Ceremonies</h3>
+          <p>Mr. Mark L. Gonzales</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
+    <div class="container">
+      <div class="section__head">
+        <img class="title-icon reveal" src="images/icons/icon-camera.png" alt="" aria-hidden="true">
+        <h2 class="reveal" id="gallery-title">Photo Gallery</h2>
+      </div>
+      <div class="gallery__well">
+        <p>Photos will appear here</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  // After the wedding the gallery moves up to sit directly under the hero.
+  (function () {
+    if (!document.documentElement.classList.contains('is-after')) return;
+    var gallery = document.getElementById('gallery'), save = document.querySelector('.save');
+    if (gallery && save && save.parentNode) save.parentNode.insertBefore(gallery, save);
+  })();
+  </script>
+
+    <div class="fl-anchor fl-anchor--right" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
+
+    <section class="section gifts" id="gifts" aria-labelledby="gifts-title">
+    <div class="container gifts__split">
+      <div class="gifts__text">
+        <img class="title-icon reveal" src="images/icons/icon-gift.png" alt="" aria-hidden="true">
+        <h2 class="reveal" id="gifts-title">Online Gifts</h2>
+        <p class="gifts__note reveal">Your presence is the best gift we could ask for. If you wish to give more, we'd greatly appreciate it!</p>
+        <button class="btn reveal" id="giftToggle" type="button" aria-expanded="false" aria-controls="giftPanel">Show gift QR</button>
+      </div>
+      <figure class="gifts__figure" id="giftPanel" hidden>
+        <img src="images/gift-qr.png" width="640" height="740" alt="InstaPay QR code for Luigi and Lovelyn" loading="lazy">
+        <a class="gifts__save" href="images/gift-qr.png" download="gift-qr.png">Save QR</a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section share" id="share" aria-labelledby="share-title">
+    <div class="container share__inner">
+      <img class="title-icon reveal" src="images/icons/icon-share.png" alt="" aria-hidden="true">
+      <h2 class="reveal" id="share-title">Share this invitation</h2>
+      <button class="btn reveal" id="copyLink" type="button">Copy website link</button>
+    </div>
+  </section>
+</main>
+
+<script>
+// Share: copy the clean invitation link, with a fallback for older browsers.
+(function () {
+  var btn = document.getElementById('copyLink');
+  if (!btn) return;
+  var label = btn.textContent, timer = null;
+
+  function fallbackCopy(text) {
+    var area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-9999px';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    area.setSelectionRange(0, area.value.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    area.remove();
+    return ok;
+  }
+
+  function copied(ok) {
+    if (!ok) return;
+    btn.textContent = 'Link copied!';
+    clearTimeout(timer);
+    timer = setTimeout(function () { btn.textContent = label; }, 2000);
+  }
+
+  btn.addEventListener('click', function () {
+    var link = window.location.origin + window.location.pathname;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(function () { copied(true); }, function () { copied(fallbackCopy(link)); });
+    } else {
+      copied(fallbackCopy(link));
+    }
+  });
+})();
+</script>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="player reveal" id="player" role="group" aria-label="Music player" hidden>
+      <audio id="song" preload="metadata"></audio>
+      <div class="player__timeline">
+        <input class="player__seek" id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek through the song" disabled>
+        <div class="player__times">
+          <span id="timeNow">0:00</span>
+          <span id="timeTotal">0:00</span>
+        </div>
+      </div>
+      <div class="player__controls">
+        <button class="player__skip" id="prevBtn" type="button" aria-label="Previous song">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="5" width="2" height="14" rx="1"/><polygon points="19,5 9,12 19,19"/></svg>
+        </button>
+        <button class="player__btn" id="playBtn" type="button" aria-label="Play" aria-pressed="false">
+          <svg class="player__icon player__icon--play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="8,5 19,12 8,19"/></svg>
+          <svg class="player__icon player__icon--pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg>
+        </button>
+        <button class="player__skip" id="nextBtn" type="button" aria-label="Next song">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="5,5 15,12 5,19"/><rect x="17" y="5" width="2" height="14" rx="1"/></svg>
+        </button>
+      </div>
+      <div class="player__vol" id="volRow">
+        <svg class="player__speaker" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+        <input class="player__volume" id="volume" type="range" min="0" max="100" step="1" value="30" aria-label="Volume" style="--p: 30%">
+      </div>
+    </div>
+  </div>
+  <figure class="slot slot--wide slot--fade-top"><figcaption>Photo 5<br><small>images/photo-5.jpg</small></figcaption><img src="images/photo-5.jpg" width="1152" height="2048" alt="Luigi and Lovelyn" loading="lazy"></figure>
+</footer>
+
+<script>
+// Countdown (Philippine time)
+(function () {
+  var target = new Date('2027-01-30T14:00:00+08:00').getTime();
+  var el = { d: document.getElementById('cd-d'), h: document.getElementById('cd-h'), m: document.getElementById('cd-m'), s: document.getElementById('cd-s') };
+  function tick() {
+    var t = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    el.d.textContent = Math.floor(t / 86400);
+    el.h.textContent = Math.floor(t % 86400 / 3600);
+    el.m.textContent = Math.floor(t % 3600 / 60);
+    el.s.textContent = t % 60;
+  }
+  // After the wedding the section is hidden, so the timer is never started.
+  if (document.documentElement.classList.contains('is-after')) return;
+  tick(); setInterval(tick, 1000);
+})();
+
+// Music player: up to five songs, seek bar, volume and first-touch autoplay. No Web Audio is used.
+(function () {
+  var audio = document.getElementById('song'), btn = document.getElementById('playBtn'),
+      box = document.getElementById('player'),
+      seek = document.getElementById('seek'), nowEl = document.getElementById('timeNow'),
+      totalEl = document.getElementById('timeTotal'), prevBtn = document.getElementById('prevBtn'),
+      nextBtn = document.getElementById('nextBtn'), vol = document.getElementById('volume'),
+      volRow = document.getElementById('volRow'), dragging = false, tracks = [], current = 0;
+
+  if (!audio || !box) return;
+
+  function formatTime(sec) {
+    if (!isFinite(sec) || sec < 0) sec = 0;
+    var whole = Math.floor(sec), m = Math.floor(whole / 60), s = whole % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function set(on) {
+    btn.setAttribute('aria-pressed', on); btn.classList.toggle('is-on', on);
+    btn.setAttribute('aria-label', on ? 'Pause' : 'Play');
+  }
+
+  // Start at 30% volume. iPhones ignore audio.volume, so hide the slider there.
+  audio.volume = 0.3;
+  if (vol && volRow) {
+    if (Math.abs(audio.volume - 0.3) < 0.001) {
+      vol.style.setProperty('--p', vol.value + '%');
+      vol.addEventListener('input', function () {
+        audio.volume = vol.value / 100;
+        vol.style.setProperty('--p', vol.value + '%');
+      });
+    } else {
+      volRow.hidden = true;
+    }
+  }
+
+  function start() {
+    var p;
+    try { p = audio.play(); } catch (e) { p = Promise.reject(e); }
+    return Promise.resolve(p).then(function () { set(true); });
+  }
+
+  // Try to play on load. If the browser blocks it, start on the first tap,
+  // click or key press, then drop the listeners. A pause stays paused.
+  var auto = true, armed = false, userPaused = false,
+      events = ['pointerdown', 'touchend', 'keydown', 'click'];
+
+  function arm() {
+    if (!auto || armed || userPaused) return;
+    armed = true;
+    events.forEach(function (t) { window.addEventListener(t, onGesture, true); });
+  }
+  function disarm() {
+    auto = false;
+    if (!armed) return;
+    armed = false;
+    events.forEach(function (t) { window.removeEventListener(t, onGesture, true); });
+  }
+  function onGesture(e) {
+    if (!auto) return;
+    if (userPaused || !audio.paused) { disarm(); return; }
+    // The transport buttons start the right song from their own click handlers,
+    // so the same gesture does not toggle playback straight back off.
+    var onTransport = btn.contains(e.target) || prevBtn.contains(e.target) || nextBtn.contains(e.target);
+    if (onTransport && (e.type !== 'keydown' || e.key === 'Enter' || e.key === ' ')) return;
+    start().then(disarm).catch(function () { /* keep listening for the next event */ });
+  }
+
+  btn.addEventListener('click', function () {
+    disarm();
+    if (audio.paused) start().catch(function () { /* leave paused */ });
+    else { audio.pause(); userPaused = true; set(false); }
+  });
+
+  // Keep the button in step no matter who starts or stops the song, including
+  // the opening cover's button.
+  audio.addEventListener('play', function () { set(true); disarm(); });
+  audio.addEventListener('pause', function () { set(false); });
+
+  function paint() { seek.style.setProperty('--p', (seek.max > 0 ? seek.value / seek.max * 100 : 0) + '%'); }
+
+  function loadTrack(index, shouldPlay) {
+    if (!tracks.length) return;
+    var count = tracks.length;
+    current = ((index % count) + count) % count;
+    var track = tracks[current];
+    dragging = false;
+    seek.max = 100;
+    seek.value = 0;
+    seek.disabled = true;
+    seek.style.setProperty('--p', '0%');
+    nowEl.textContent = '0:00';
+    totalEl.textContent = '0:00';
+    audio.src = track.src;
+    audio.load();
+    if (shouldPlay) start().catch(function () { /* leave paused */ });
+  }
+
+  function syncMeta() {
+    if (!tracks.length) return;
+    var duration = audio.duration;
+    var known = isFinite(duration) && duration > 0;
+    seek.max = known ? duration : 100;
+    seek.disabled = !known;
+    totalEl.textContent = formatTime(known ? duration : 0);
+    if (!dragging) {
+      seek.value = known ? Math.min(audio.currentTime || 0, duration) : 0;
+      nowEl.textContent = formatTime(audio.currentTime || 0);
+      paint();
+    }
+  }
+
+  audio.addEventListener('loadedmetadata', syncMeta);
+  audio.addEventListener('durationchange', syncMeta);
+  audio.addEventListener('timeupdate', function () {
+    if (dragging || !tracks.length) return;
+    seek.value = audio.currentTime;
+    nowEl.textContent = formatTime(audio.currentTime);
+    paint();
+  });
+  seek.addEventListener('input', function () {
+    dragging = true;
+    nowEl.textContent = formatTime(parseFloat(seek.value));
+    paint();
+  });
+  seek.addEventListener('change', function () {
+    if (tracks.length) {
+      var t = parseFloat(seek.value);
+      if (isFinite(t)) {
+        try { audio.currentTime = t; } catch (e) {}
+        nowEl.textContent = formatTime(t);
+      }
+    }
+    dragging = false;
+  });
+
+  audio.addEventListener('ended', function () {
+    loadTrack(current + 1, true);
+  });
+
+  prevBtn.addEventListener('click', function () {
+    disarm();
+    if (audio.currentTime > 3) {
+      try { audio.currentTime = 0; } catch (e) {}
+      dragging = false;
+      seek.value = 0;
+      seek.style.setProperty('--p', '0%');
+      nowEl.textContent = '0:00';
+      if (audio.paused) start().catch(function () { /* leave paused */ });
+    } else {
+      loadTrack(current - 1, true);
+    }
+  });
+
+  nextBtn.addEventListener('click', function () {
+    disarm();
+    loadTrack(current + 1, true);
+  });
+
+  function buildPlaylist() {
+    var checks = [0, 1, 2, 3, 4].map(function (i) {
+      return new Promise(function (resolve) {
+        var src = 'music/song' + (i + 1) + '.mp3';
+        var probe = new Audio();
+        probe.preload = 'metadata';
+        probe.addEventListener('loadedmetadata', function () {
+          resolve({ src: src, index: i });
+        }, { once: true });
+        probe.addEventListener('error', function () { resolve(null); }, { once: true });
+        probe.src = src;
+      });
+    });
+    return Promise.all(checks).then(function (results) {
+      return results.filter(Boolean);
+    });
+  }
+
+  buildPlaylist().then(function (list) {
+    tracks = list;
+    if (!tracks.length) { box.hidden = true; return; }
+    box.hidden = false;
+    loadTrack(0, false);
+    arm();
+    start().then(disarm).catch(function () { /* blocked: armed above */ });
+  });
+
+  // Empty photo slots show a label on your computer and are hidden on the live site.
+  document.querySelectorAll('.slot img').forEach(function (img) {
+    // Photo 7 has its own missing-file rule: the figure stays in place and is hidden.
+    if (/photo-7\.jpg$/.test(img.getAttribute('src') || '')) return;
+    function missing() { var s = img.closest('.slot'); img.remove(); if (location.protocol !== 'file:') s.remove(); }
+    if (img.complete && !img.naturalWidth) missing(); else img.addEventListener('error', missing);
+  });
+})();
+
+// Opening cover: the button starts the music inside the tap, animates the
+// welcome screen away, then puts it away and unlocks the page.
+(function () {
+  var cover = document.getElementById('cover'), open = document.getElementById('coverOpen');
+  if (!cover) return;
+  var root = document.documentElement;
+  if (!open) return;
+
+  // Keep the page at the top while the welcome screen is showing, including
+  // when a fragment in the URL tries to scroll down after the page loads.
+  function holdTop() {
+    if (window.scrollY === 0 && window.scrollX === 0) return;
+    var behavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = behavior;
+  }
+  window.addEventListener('scroll', holdTop, { passive: true });
+
+  // Hold focus on the cover's one control while the page behind it is inert.
+  var main = document.getElementById('main'), footer = document.querySelector('.footer');
+  var page = document.getElementById('page');
+  if (main) main.inert = true;
+  if (footer) footer.inert = true;
+  function trapTab(e) {
+    if (e.key === 'Tab' && !open.disabled) {
+      e.preventDefault();
+      open.focus({ preventScroll: true });
+    }
+  }
+  document.addEventListener('keydown', trapTab, true);
+
+  open.focus({ preventScroll: true });
+
+  open.addEventListener('click', function () {
+    open.disabled = true;
+    var behavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = behavior;
+
+    // Music starts inside the tap itself, at 30%.
+    var audio = document.getElementById('song');
+    if (audio) {
+      audio.volume = 0.3;
+      try {
+        var playing = audio.play();
+        if (playing && playing.catch) playing.catch(function () {});
+      } catch (e) {}
+    }
+
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    cover.classList.add('is-closing');
+    if (!reduced && page) {
+      page.style.willChange = 'transform, filter';
+      page.classList.add('is-opening');
+    }
+
+    setTimeout(function () {
+      document.removeEventListener('keydown', trapTab, true);
+      window.removeEventListener('scroll', holdTop);
+      if (main) main.inert = false;
+      if (footer) footer.inert = false;
+      if (page) {
+        page.classList.remove('is-opening');
+        page.style.willChange = '';
+        page.style.filter = '';
+        page.style.transform = '';
+      }
+      cover.style.display = 'none';
+      root.classList.remove('has-cover');
+      root.style.overflow = '';
+    }, reduced ? 300 : 1500);
+  }, { once: true });
+})();
+
+// Online gifts: the QR code stays hidden until a guest asks for it.
+(function () {
+  var btn = document.getElementById('giftToggle'), panel = document.getElementById('giftPanel');
+  if (!btn || !panel) return;
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    btn.textContent = open ? 'Show gift QR' : 'Hide gift QR';
+    panel.hidden = open;
+  });
+})();
+</script>
+<script>
+// Photo gallery: photos from every album flattened in order, with a full-screen viewer.
+(function () {
+  var GALLERY_URL = 'https://script.google.com/macros/s/AKfycbxxlhLYq4T-Y8pJ33aLurRs_kg25_GQgoXjqfWl1tgrwjI5zzf3TbCGADAdwbFxN4WpSA/exec';
+  const MAX_PHOTOS = 6;
+  var well = document.querySelector('#gallery .gallery__well');
+  if (!well) return;
+
+  function thumbUrl(id) { return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w600'; }
+  function largeUrl(id) { return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w2400'; }
+
+  function showState(text, withRetry) {
+    well.classList.remove('has-photos');
+    well.textContent = '';
+    var box = document.createElement('div');
+    box.className = 'gallery__state';
+    var msg = document.createElement('p');
+    msg.textContent = text;
+    box.appendChild(msg);
+    if (withRetry) {
+      var retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'btn gallery__retry';
+      retry.textContent = 'Retry';
+      retry.addEventListener('click', load);
+      box.appendChild(retry);
+    }
+    well.appendChild(box);
+  }
+
+  function normalize(data) {
+    var albums = data && Array.isArray(data.albums) ? data.albums : [];
+    var photos = [];
+    albums.forEach(function (album) {
+      var list = album && Array.isArray(album.photos) ? album.photos : [];
+      list.forEach(function (id) {
+        if (typeof id === 'string' && id !== '') photos.push(id);
+      });
+    });
+    return photos;
+  }
+
+  function load() {
+    well.setAttribute('aria-busy', 'true');
+    showState('Loading photos...', false);
+    fetch(GALLERY_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('Gallery request failed: ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        well.removeAttribute('aria-busy');
+        var photos = normalize(data);
+        if (!photos.length) { showState('Photos will appear here', false); return; }
+        renderPhotos(photos);
+      })
+      .catch(function () {
+        well.removeAttribute('aria-busy');
+        showState('Photos could not load', true);
+      });
+  }
+
+  // ----- full-screen viewer -----
+  var viewer, vLayers = [], vCount, vClose, vPrevTap, vNextTap;
+  var vIndex = 0, lastFocus = null;
+  var vOn = -1, vLoading = false, vClosing = false, vLoadToken = 0, vTimer = null;
+  var vPreloads = [];
+  var vSuppressTapUntil = 0;
+
+  function reduceMotion() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  function buildViewer() {
+    viewer = document.createElement('div');
+    viewer.className = 'viewer';
+    viewer.hidden = true;
+    viewer.setAttribute('role', 'dialog');
+    viewer.setAttribute('aria-modal', 'true');
+    viewer.setAttribute('aria-label', 'Photo viewer');
+    viewer.innerHTML =
+      '<figure class="viewer__stage"></figure>' +
+      '<button class="viewer__tap viewer__tap--prev" type="button" aria-label="Previous photo"></button>' +
+      '<button class="viewer__tap viewer__tap--next" type="button" aria-label="Next photo"></button>' +
+      '<div class="viewer__bar">' +
+        '<span class="viewer__count" aria-hidden="true"></span>' +
+        '<button class="viewer__close" type="button" aria-label="Close viewer">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
+        '</button>' +
+      '</div>';
+    document.body.appendChild(viewer);
+
+    // Two stacked photo layers: the visible photo and the one fading in.
+    var stage = viewer.querySelector('.viewer__stage');
+    for (var i = 0; i < 2; i++) {
+      var img = document.createElement('img');
+      img.className = 'lb__img';
+      img.alt = '';
+      img.decoding = 'async';
+      stage.appendChild(img);
+      vLayers.push(img);
+    }
+    vCount = viewer.querySelector('.viewer__count');
+    vClose = viewer.querySelector('.viewer__close');
+    vPrevTap = viewer.querySelector('.viewer__tap--prev');
+    vNextTap = viewer.querySelector('.viewer__tap--next');
+
+    vClose.addEventListener('click', closeViewer);
+    vPrevTap.addEventListener('click', function () { tapStep(-1); });
+    vNextTap.addEventListener('click', function () { tapStep(1); });
+
+    viewer.addEventListener('transitionend', function (e) {
+      if (e.target !== viewer || e.propertyName !== 'opacity') return;
+      if (vClosing) finishClose();
+    });
+
+    // Swipe left / right on touch screens.
+    var tracking = false, startX = 0, startY = 0;
+    viewer.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) { tracking = false; return; }
+      tracking = true;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+    viewer.addEventListener('touchend', function (e) {
+      if (!tracking || !e.changedTouches.length) return;
+      tracking = false;
+      var dx = e.changedTouches[0].clientX - startX;
+      var dy = e.changedTouches[0].clientY - startY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) <= Math.abs(dy)) return;
+      // The swipe can also produce a click on a tap half; do not step twice.
+      vSuppressTapUntil = Date.now() + 450;
+      step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    viewer.addEventListener('touchcancel', function () { tracking = false; }, { passive: true });
+  }
+
+  function tapStep(dir) {
+    if (Date.now() < vSuppressTapUntil) return;
+    step(dir);
+  }
+
+  function syncLayers() {
+    for (var i = 0; i < vLayers.length; i++) {
+      vLayers[i].classList.toggle('is-on', i === vOn);
+    }
+  }
+
+  function resetLayers() {
+    vLoadToken++;
+    vLoading = false;
+    vOn = -1;
+    vPreloads = [];
+    for (var i = 0; i < vLayers.length; i++) {
+      var img = vLayers[i];
+      img.onload = null;
+      img.onerror = null;
+      img.className = 'lb__img';
+      img.alt = '';
+      img.removeAttribute('src');
+    }
+    if (vCount) vCount.textContent = '';
+  }
+
+  // Warm the neighbours at viewer resolution so the next change is instant.
+  function preloadNeighbors() {
+    var total = allPhotos.length;
+    if (total < 2) return;
+    var nextId = allPhotos[(vIndex + 1) % total];
+    var prevId = allPhotos[(vIndex - 1 + total) % total];
+    var ids = nextId === prevId ? [nextId] : [nextId, prevId];
+    ids.forEach(function (id) {
+      var pre = new Image();
+      pre.src = largeUrl(id);
+      vPreloads.push(pre);
+    });
+    if (vPreloads.length > 4) vPreloads = vPreloads.slice(-4);
+  }
+
+  function showPhoto(index) {
+    var total = allPhotos.length;
+    if (!total) return;
+    var target = ((index % total) + total) % total;
+    var incomingIndex = vOn < 0 ? 0 : 1 - vOn;
+    var outgoing = vOn < 0 ? null : vLayers[vOn];
+    var incoming = vLayers[incomingIndex];
+    var id = allPhotos[target];
+    var urls = [
+      largeUrl(id),
+      'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w1600',
+      thumbUrl(id)
+    ];
+    var attempt = 0;
+    var token = ++vLoadToken;
+    vLoading = true;
+    // Cancel any fade-out still running on this layer so an unloaded photo can never peek through.
+    incoming.classList.add('is-loading');
+
+    incoming.onload = function () {
+      if (token !== vLoadToken || vClosing) return;
+      incoming.onload = null;
+      incoming.onerror = null;
+      // Restore the opacity transition at 0, then turn is-on and crossfade over the old photo.
+      incoming.classList.remove('is-loading');
+      void incoming.offsetWidth;
+      vIndex = target;
+      vOn = incomingIndex;
+      vLoading = false;
+      incoming.alt = 'Photo ' + (target + 1) + ' of ' + total;
+      if (outgoing) outgoing.alt = '';
+      syncLayers();
+      vCount.textContent = (target + 1) + ' / ' + total;
+      preloadNeighbors();
+    };
+    incoming.onerror = function () {
+      if (token !== vLoadToken || vClosing) return;
+      attempt++;
+      if (attempt < urls.length) {
+        incoming.src = urls[attempt];
+        return;
+      }
+      incoming.onload = null;
+      incoming.onerror = null;
+      vLoading = false;
+      if (vOn < 0) vIndex = target;
+    };
+    incoming.src = urls[0];
+  }
+
+  function step(dir) {
+    if (!viewer || viewer.hidden || vClosing || vLoading || allPhotos.length < 2) return;
+    showPhoto(vIndex + dir);
+  }
+
+  function openViewer(index, opener) {
+    if (!viewer) buildViewer();
+    if (!allPhotos.length) return;
+    lastFocus = opener || document.activeElement;
+    clearTimeout(vTimer);
+    vTimer = null;
+    vClosing = false;
+    resetLayers();
+    viewer.classList.remove('is-open', 'is-closing');
+    document.documentElement.classList.add('is-viewing');
+    viewer.hidden = false;
+    // Commit the transparent state, then fade only the viewer's opacity in.
+    void viewer.offsetWidth;
+    viewer.classList.add('is-open');
+    document.addEventListener('keydown', onKey);
+    var total = allPhotos.length;
+    vIndex = ((index % total) + total) % total;
+    showPhoto(vIndex);
+    vClose.focus({ preventScroll: true });
+  }
+
+  function closeViewer() {
+    if (!viewer || viewer.hidden || vClosing) return;
+    vClosing = true;
+    clearTimeout(vTimer);
+    vTimer = null;
+    document.removeEventListener('keydown', onKey);
+    viewer.classList.remove('is-open');
+    viewer.classList.add('is-closing');
+    if (reduceMotion()) { finishClose(); return; }
+    vTimer = setTimeout(finishClose, 350);
+  }
+
+  function finishClose() {
+    if (!vClosing) return;
+    vClosing = false;
+    clearTimeout(vTimer);
+    vTimer = null;
+    resetLayers();
+    viewer.classList.remove('is-open', 'is-closing');
+    viewer.hidden = true;
+    document.documentElement.classList.remove('is-viewing');
+    var target = lastFocus;
+    lastFocus = null;
+    if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+  }
+
+  function trapFocus(e) {
+    var items = [].slice.call(viewer.querySelectorAll('a[href], button')).filter(function (el) {
+      return !el.hidden && el.getClientRects().length > 0;
+    });
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey) {
+      if (document.activeElement === first || !viewer.contains(document.activeElement)) { e.preventDefault(); last.focus(); }
+    } else if (document.activeElement === last) {
+      e.preventDefault(); first.focus();
+    }
+  }
+
+  function onKey(e) {
+    if (e.key === 'Escape') { e.preventDefault(); closeViewer(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    else if (e.key === 'Tab') { trapFocus(e); }
+  }
+
+  // ----- flat grid: first MAX_PHOTOS now, then MAX_PHOTOS per "View more" tap -----
+  var allPhotos = [], shownCount = 0, gridEl = null, moreWrap = null;
+
+  function syncThumbLabels() {
+    var thumbs = gridEl.querySelectorAll('.gallery__thumb');
+    for (var i = 0; i < thumbs.length; i++) {
+      thumbs[i].setAttribute('aria-label', 'Open photo ' + (i + 1) + ' of ' + thumbs.length);
+    }
+  }
+
+  function appendBatch() {
+    var end = Math.min(shownCount + MAX_PHOTOS, allPhotos.length);
+    var frag = document.createDocumentFragment();
+    for (var i = shownCount; i < end; i++) {
+      (function (id, index) {
+        var item = document.createElement('li');
+        item.className = 'gallery__item gallery__item--appear';
+        var thumb = document.createElement('button');
+        thumb.type = 'button';
+        thumb.className = 'gallery__thumb';
+        thumb.setAttribute('aria-label', 'Open photo ' + (index + 1) + ' of ' + allPhotos.length);
+        var img = document.createElement('img');
+        img.alt = '';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.src = thumbUrl(id);
+        img.addEventListener('error', function () {
+          if (img.dataset.retried) { thumb.classList.add('is-failed'); return; }
+          img.dataset.retried = '1';
+          img.src = thumbUrl(id) + '&retry=1';
+        });
+        thumb.appendChild(img);
+        thumb.addEventListener('click', function () { openViewer(index, thumb); });
+        item.appendChild(thumb);
+        frag.appendChild(item);
+      })(allPhotos[i], i);
+    }
+    shownCount = end;
+    gridEl.appendChild(frag);
+    syncThumbLabels();
+    if (moreWrap) moreWrap.hidden = shownCount >= allPhotos.length;
+  }
+
+  function renderPhotos(photos) {
+    allPhotos = photos;
+    shownCount = 0;
+    well.textContent = '';
+    well.classList.add('has-photos');
+    gridEl = document.createElement('ul');
+    gridEl.className = 'gallery__grid';
+    moreWrap = document.createElement('div');
+    moreWrap.className = 'gallery__more';
+    var moreBtn = document.createElement('button');
+    moreBtn.type = 'button';
+    moreBtn.className = 'btn';
+    moreBtn.textContent = 'View more';
+    moreBtn.addEventListener('click', appendBatch);
+    moreWrap.appendChild(moreBtn);
+    well.appendChild(gridEl);
+    well.appendChild(moreWrap);
+    appendBatch();
+  }
+
+  load();
+})();
+</script>
+<script>
+// Background florals: depth parallax. Each flower scrolls at 0.25 of the page
+// speed, measured from where it sits on screen, so it never drifts away.
+(function () {
+  var anchors = Array.prototype.slice.call(document.querySelectorAll('.fl-anchor'));
+  if (!anchors.length) return;
+  var imgs = anchors.map(function (a) { return a.querySelector('.fl'); });
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var pending = false;
+
+  function clear() {
+    imgs.forEach(function (img) { if (img) img.style.removeProperty('--py'); });
+  }
+
+  function update() {
+    pending = false;
+    if (reduced.matches) return;
+    var vh = window.innerHeight;
+    for (var i = 0; i < anchors.length; i++) {
+      var rect = anchors[i].getBoundingClientRect();
+      if (rect.top < -1000 || rect.top > vh + 1000) continue;
+      var center = rect.top + 240;
+      var offset = (vh / 2 - center) * 0.25;
+      if (imgs[i]) imgs[i].style.setProperty('--py', offset.toFixed(2) + 'px');
+    }
+  }
+
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(update);
+  }
+
+  function onMotionChange() {
+    if (reduced.matches) clear(); else schedule();
+  }
+
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  if (reduced.addEventListener) reduced.addEventListener('change', onMotionChange);
+  schedule();
+})();
+</script>
+
+<dialog id="ps-dialog" class="ps-dialog" aria-labelledby="ps-dialog-title">
+  <header>
+    <h2 id="ps-dialog-title">Principal Sponsors</h2>
+    <button type="button" class="ps-close" aria-label="Close">&times;</button>
+  </header>
+  <ul class="ps-grid">
+    <li class="ps-l">Mr. Cordel Anamong</li><li class="ps-r">Mrs. Edgie Anamong</li>
+    <li class="ps-l">Mr. Brian Mader-an</li><li class="ps-r">Mrs. Leni Mader-an</li>
+    <li class="ps-l">Mr. Edward Aquintey</li><li class="ps-r">Mrs. Janice Aquintey</li>
+    <li class="ps-l">Mr. Marlon Antonio</li><li class="ps-r">Mrs. Delia Antonio</li>
+    <li class="ps-l">Mr. Sorel Amancio</li><li class="ps-r">Mrs. Marilou Amancio</li>
+    <li class="ps-l">Mr. Larry Aquin</li><li class="ps-r">Mrs. Letty Aquin</li>
+    <li class="ps-l">Mr. Rafael Bayacsan</li><li class="ps-r">Mrs. Annie Bayacsan</li>
+    <li class="ps-l">Mr. Carlos Binay-an</li><li class="ps-r">Mrs. Alona Binay-an</li>
+    <li class="ps-l">Mr. Rodrigo Siano</li><li class="ps-r">Mrs. Natalia Delmas Bantasan</li>
+    <li class="ps-l">Mr. Victor Buya</li><li class="ps-r">Mrs. Leonor Buya</li>
+    <li class="ps-l">Mr. Erwin Killip</li><li class="ps-r">Mrs. Biatrez Bradbury</li>
+    <li class="ps-l">Mr. George Bisen</li><li class="ps-r">Mrs. Alma Bisen</li>
+    <li class="ps-l">Mr. Antonio Billanes</li><li class="ps-r">Mrs. Leonida Billanes</li>
+    <li class="ps-l">Mr. Manny Bugarin</li><li class="ps-r">Mrs. Mildred Bugarin</li>
+    <li class="ps-l">Mr. Gaspar Bongalo</li><li class="ps-r">Mrs. Remy Bongalo</li>
+    <li class="ps-l">Mr. Mario Casem</li><li class="ps-r">Mrs. Elnora Casem</li>
+    <li class="ps-l">Mr. Jeffrey Celino</li><li class="ps-r">Mrs. Arlene Celino</li>
+    <li class="ps-l">Mr. Reynold Singol</li><li class="ps-r">Mrs. Rosalyn Ciriaco</li>
+    <li class="ps-l">Mrs. Janet Bautista</li><li class="ps-r">Ms. Rose Calascas</li>
+    <li class="ps-l">Mr. Jessie Caragay</li><li class="ps-r">Mrs. Chona Caragay</li>
+    <li class="ps-l">Mr. Rodelio Dalilis</li><li class="ps-r">Mrs. Theresa Dalilis</li>
+    <li class="ps-l">Mr. Roco Delos Santos</li><li class="ps-r">Mrs. Margarette Delos Santos</li>
+    <li class="ps-l">Mr. Rolly Banas</li><li class="ps-r">Ms. Evelyn Dulnuan</li>
+    <li class="ps-l">Mr. Joefrey Dimot</li><li class="ps-r">Mrs. Elsie Dimot</li>
+    <li class="ps-l">Mr. Mateo Dulag III</li><li class="ps-r">Mrs. Aileen Mae Gayman</li>
+    <li class="ps-l">Mr. Jefferson Ganaba</li><li class="ps-r">Mrs. Marjorie Ganaba</li>
+    <li class="ps-l">Mr. Yoshio Labi</li><li class="ps-r">Mrs. Josie Labi</li>
+    <li class="ps-l">Mr. Bernard Coliado</li><li class="ps-r">Mrs. Mina Coliado</li>
+    <li class="ps-l">Mr. Milton John Maguen</li><li class="ps-r">Mrs. Agustina Maguen</li>
+    <li class="ps-l">Mr. Gregorio Manuel</li><li class="ps-r">Mrs. Nora Manuel</li>
+    <li class="ps-l">Mr. Oral Quintol</li><li class="ps-r">Mrs. Adela Quintol</li>
+    <li class="ps-l">Mr. Bobot Daping</li><li class="ps-r">Mrs. Wilma Perto</li>
+    <li class="ps-l">Mr. Atos Adonis</li><li class="ps-r">Mrs. Myra Tampoc</li>
+    <li class="ps-l">Mr. Billy Uyammi</li><li class="ps-r">Mrs. Luz Uyammi</li>
+    <li class="ps-l">Mr. Reynaldo Urbano</li><li class="ps-r">Mrs. Arlene Grace Urbano</li>
+    <li class="ps-l">Mr. Juanito Valle Jr.</li><li class="ps-r">Mrs. Nelly Valle</li>
+    <li class="ps-l">Mr. Alfonso Guleng</li><li class="ps-r">Mrs. Jean Dambiray</li>
+    <li class="ps-l">Mr. Willy Espineda</li><li class="ps-r">Mrs. Wilma Espineda</li>
+    <li class="ps-l">Mrs. Irene Dambiray</li><li class="ps-r">Mrs. Rosemarie Briones</li>
+  </ul>
+</dialog>
+</div>
+
+<script>
+// Principal Sponsors: the Entourage title opens a native modal dialog.
+(function () {
+  var dialog = document.getElementById('ps-dialog');
+  var openBtn = document.getElementById('ps-open');
+  if (!dialog || !openBtn || typeof dialog.showModal !== 'function') return;
+  var closeBtn = dialog.querySelector('.ps-close');
+  var grid = dialog.querySelector('.ps-grid');
+  var closing = false;
+
+  function lock() {
+    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+  }
+
+  function unlock() {
+    document.body.style.overflow = '';
+    document.documentElement.style.overflow = '';
+  }
+
+  function reducedMotion() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  // Shrink the list text until the longest name fits its column on one line.
+  function fitPs() {
+    if (!grid || !dialog.open || !grid.clientWidth) return;
+    var items = grid.querySelectorAll('li');
+    // The reduced-motion reset puts a near-zero transition on every element,
+    // which would make inherited font-size changes lag behind the measuring
+    // pass. Switch transitions off while sizing, then restore them.
+    var i;
+    grid.style.transition = 'none';
+    for (i = 0; i < items.length; i++) items[i].style.transition = 'none';
+    grid.style.fontSize = '16px';
+    var widest = 0;
+    for (i = 0; i < items.length; i++) {
+      var w = items[i].scrollWidth;
+      // A right-aligned name that is too wide spills to the left, which
+      // scrollWidth does not count, so measure its text as well.
+      var range = document.createRange();
+      range.selectNodeContents(items[i]);
+      var textW = Math.ceil(range.getBoundingClientRect().width);
+      if (textW > w) w = textW;
+      if (w > widest) widest = w;
+    }
+    if (widest) {
+      var style = window.getComputedStyle(grid);
+      var padding = (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
+      var gap = parseFloat(style.columnGap) || 0;
+      var column = (grid.clientWidth - padding - gap) / 2;
+      var size = 16 * column / widest;
+      size = Math.floor(size * 10) / 10 - 0.3;
+      size = Math.max(9, Math.min(15, size));
+      grid.style.fontSize = size + 'px';
+    } else {
+      grid.style.fontSize = '';
+    }
+    grid.style.transition = '';
+    for (i = 0; i < items.length; i++) items[i].style.transition = '';
+  }
+
+  function refitIfOpen() {
+    if (dialog.open && !closing) fitPs();
+  }
+
+  // Web fonts can arrive after the popup opens and make the names wider.
+  if (document.fonts) {
+    if (document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', refitIfOpen);
+    if (document.fonts.ready && document.fonts.ready.then) document.fonts.ready.then(refitIfOpen);
+  }
+
+  function closePs() {
+    if (!dialog.open || closing) return;
+    if (reducedMotion()) {
+      dialog.classList.remove('is-closing');
+      dialog.close();
+      unlock();
+      return;
+    }
+    closing = true;
+    dialog.classList.add('is-closing');
+    var timer;
+    function finish() {
+      if (!closing) return;
+      closing = false;
+      clearTimeout(timer);
+      dialog.removeEventListener('animationend', onEnd);
+      dialog.classList.remove('is-closing');
+      if (dialog.open) dialog.close();
+      unlock();
+    }
+    function onEnd(e) {
+      if (e.target !== dialog || e.animationName !== 'ps-out') return;
+      finish();
+    }
+    dialog.addEventListener('animationend', onEnd);
+    timer = setTimeout(finish, 400);
+  }
+
+  openBtn.addEventListener('click', function () {
+    if (dialog.open) return;
+    closing = false;
+    lock();
+    dialog.classList.remove('is-closing');
+    dialog.showModal();
+    fitPs();
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', closePs);
+  }
+
+  // Esc asks to close: run the same animated close instead of closing at once.
+  dialog.addEventListener('cancel', function (e) {
+    e.preventDefault();
+    closePs();
+  });
+
+  // Esc, the X button and a backdrop click all end in 'close'.
+  dialog.addEventListener('close', function () {
+    closing = false;
+    dialog.classList.remove('is-closing');
+    unlock();
+  });
+
+  // The backdrop is the dialog's own box: a click that lands outside the panel
+  // targets the dialog element itself.
+  dialog.addEventListener('click', function (e) {
+    if (e.target !== dialog) return;
+    var r = dialog.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) closePs();
+  });
+
+  window.addEventListener('resize', refitIfOpen);
+})();
+</script>
+</body>
+</html>
