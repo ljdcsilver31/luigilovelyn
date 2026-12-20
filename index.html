@@ -128,6 +128,22 @@ window.scrollTo(0, 0);
       <p class="venue__addr reveal">Purok 6 Bagbag, Bauang, La Union</p>
       <figure class="slot slot--natural venue__photo reveal"><figcaption>Photo 6<br><small>images/photo-6.jpg</small></figcaption><img src="images/photo-6.jpg" alt="Don Conrado Winery and Beach House" loading="lazy"></figure>
       <figure class="slot slot--natural venue__photo"><figcaption>Photo 7<br><small>images/photo-7.jpg</small></figcaption><img src="images/photo-7.jpg" alt="Don Conrado Winery and Beach House" loading="lazy"></figure>
+      <script>
+      // Photo 7 is optional: if the file is missing, hide the whole figure (no placeholder or gap).
+      (function () {
+        var imgs = document.querySelectorAll('figure img');
+        for (var i = 0; i < imgs.length; i++) {
+          var img = imgs[i];
+          if (!/photo-7\.jpg$/.test(img.getAttribute('src') || '')) continue;
+          var figure = img.closest ? img.closest('figure') : img.parentNode;
+          if (!figure) continue;
+          function hide() { figure.style.display = 'none'; }
+          img.addEventListener('error', hide);
+          img.loading = 'eager';
+          if (img.complete && img.naturalWidth === 0) hide();
+        }
+      })();
+      </script>
       <div class="map reveal">
         <iframe title="Map of Don Conrado Winery and Beach House" src="https://www.google.com/maps?q=Don+Conrado+Winery+%26+Beach+House,+Bauang,+La+Union&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
@@ -182,8 +198,6 @@ window.scrollTo(0, 0);
     </div>
   </section>
 
-  <div class="fl-anchor fl-anchor--right" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
-
     <section class="section entourage" id="entourage" aria-labelledby="entourage-title">
     <div class="fl-anchor fl-anchor--left" aria-hidden="true"><img class="fl" src="images/floral-left.png" alt=""></div>
     <div class="fl-anchor fl-anchor--at fl-anchor--right" style="top: 26%" aria-hidden="true"><img class="fl" src="images/floral-right.png" alt=""></div>
@@ -197,8 +211,10 @@ window.scrollTo(0, 0);
 
       <div class="entourage__grid">
         <article class="entourage__group reveal" style="--d: 0s">
-          <h3><button type="button" id="ps-open" class="ps-open" aria-haspopup="dialog" aria-controls="ps-dialog">Principal Sponsors</button></h3>
-          <p class="ps-hint">Tap to see the list</p>
+          <button type="button" id="ps-open" class="ps-open" aria-haspopup="dialog" aria-controls="ps-dialog">
+            <span class="ps-open__title">Principal Sponsors</span>
+            <span class="ps-open__hint">Tap to see the list ›</span>
+          </button>
         </article>
 
         <article class="entourage__group reveal" style="--d: .36s">
@@ -245,6 +261,16 @@ window.scrollTo(0, 0);
         </article>
 
         <article class="entourage__group reveal" style="--d: .24s">
+          <h3>Parents of the Groom</h3>
+          <p class="stack"><span class="nm">Larry Dela Cruz (+)</span><span class="nm">Liahona Dela Cruz</span></p>
+        </article>
+
+        <article class="entourage__group reveal" style="--d: .36s">
+          <h3>Parents of the Bride</h3>
+          <p class="stack"><span class="nm">Ramon Singol</span><span class="nm">Marlyn Pandoyos</span></p>
+        </article>
+
+        <article class="entourage__group entourage__group--mc reveal" style="--d: .24s">
           <h3>Master of Ceremonies</h3>
           <p>Mr. Mark L. Gonzales</p>
         </article>
@@ -578,6 +604,8 @@ window.scrollTo(0, 0);
 
   // Empty photo slots show a label on your computer and are hidden on the live site.
   document.querySelectorAll('.slot img').forEach(function (img) {
+    // Photo 7 has its own missing-file rule: the figure stays in place and is hidden.
+    if (/photo-7\.jpg$/.test(img.getAttribute('src') || '')) return;
     function missing() { var s = img.closest('.slot'); img.remove(); if (location.protocol !== 'file:') s.remove(); }
     if (img.complete && !img.naturalWidth) missing(); else img.addEventListener('error', missing);
   });

@@ -697,6 +697,20 @@ button.btn {
   line-height: 1.7;
 }
 
+/* Master of Ceremonies sits last and reads quieter than the entourage groups. */
+.entourage__group--mc {
+  margin-top: 1.5rem;
+}
+
+.entourage__group--mc h3 {
+  font-size: calc(1.2rem * .78);
+}
+
+.entourage__group--mc p:not(.stack) {
+  font-size: .9rem;
+  color: var(--ink-soft);
+}
+
 .roles {
   display: grid;
   gap: var(--space-sm);
@@ -760,22 +774,45 @@ button.btn {
 }
 
 /* ---------- Principal Sponsors ---------- */
-/* The group title is a real button that looks exactly like the h3 titles. */
+/* The whole title + hint block is one button that opens the sponsors list. */
 .ps-open {
-  padding: 0;
+  display: block;
+  width: 100%;
+  padding: .5rem 0;
   border: 0;
   background: none;
   font: inherit;
-  color: var(--gold);
+  color: inherit;
   letter-spacing: inherit;
   text-align: center;
   cursor: pointer;
 }
 
-.entourage__group p.ps-hint {
+.ps-open:active {
+  opacity: .7;
+}
+
+/* First span keeps the group title look; second matches the old hint text. */
+.ps-open__title {
+  display: block;
+  margin-bottom: var(--space-sm);
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.2;
+  color: var(--gold);
+  overflow-wrap: break-word;
+  text-wrap: balance;
+  text-align: center;
+}
+
+.ps-open__hint {
+  display: block;
   font-size: .85rem;
   line-height: 1.5;
   color: var(--ink-soft);
+  text-align: center;
 }
 
 /* Modal list styled like a printed invitation. */
